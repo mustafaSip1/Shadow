@@ -330,4 +330,10 @@
     }
 
     function handleBackdrop(e) {
-      if (e.target
+      if (e.target === e.currentTarget) {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>
